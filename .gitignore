@@ -1,0 +1,9 @@
+# Obsidian: личные и служебные файлы (настройки хранилища коммитим)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/hotkeys.json
+.obsidian/plugins/
+.obsidian/themes/
+.obsidian/snippets/
+.trash/
